@@ -1,0 +1,12 @@
+{
+  "name": "Primitives & équations différentielles — Laboratoire interactif SM",
+  "short_name": "Labo SM",
+  "description": "Laboratoire interactif : primitives et équations différentielles (2e Bac SM).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4338ca",
+  "lang": "fr",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
